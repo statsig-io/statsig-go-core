@@ -4,7 +4,7 @@ go 1.24
 
 require (
 	github.com/ebitengine/purego v0.10.1
-	github.com/statsig-io/go-server-core-binaries-linux-gnu v0.26.1-rc.2612221920
-	github.com/statsig-io/go-server-core-binaries-linux-musl v0.26.1-rc.2612221920
-	github.com/statsig-io/go-server-core-binaries-macos v0.26.1-rc.2612221920
+	github.com/statsig-io/go-server-core-binaries-linux-gnu v0.26.1-beta.2612240204
+	github.com/statsig-io/go-server-core-binaries-linux-musl v0.26.1-beta.2612240204
+	github.com/statsig-io/go-server-core-binaries-macos v0.26.1-beta.2612240204
 )
